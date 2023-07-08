@@ -1,5 +1,5 @@
 * [Home](_Home)
-* Todo's
+* [Todo's](_Todo)
 * Goals
 * Weather
 * Journal
