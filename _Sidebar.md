@@ -1,3 +1,4 @@
+* [Home](_Home)
 * Todo's
 * Goals
 * Weather
